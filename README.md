@@ -80,17 +80,7 @@
 <div align="center">
   </div>
 <div align="center">
-  <!--START_SECTION:waka-->
-
-```txt
-From: 24 October 2026 - To: 31 October 2026
-
-Python   1 min                 █████████████████████████   100.00 %
-```
-
-<!--END_SECTION:waka-->
-  <!--<img src="https://github-readme-activity-graph.vercel.app/graph?username=Himanshu25102005&radius=16&theme=dracula&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div> -->
+ <!--  -->
   <p align="center">
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Himanshu25102005/Himanshu25102005/output/pacman-contribution-graph-dark.svg">
